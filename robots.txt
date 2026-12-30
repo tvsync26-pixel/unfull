@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tvsync26-pixel.github.io/unfull/sitemap.xml
